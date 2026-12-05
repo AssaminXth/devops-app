@@ -11,4 +11,5 @@
 
 ## สมาชิกทีม
 
-- S. Wongpiyapaiboon
+- kando7112-dev (ดูแลโค้ด)
+
